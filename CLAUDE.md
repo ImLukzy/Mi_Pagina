@@ -15,7 +15,7 @@ Página personal de ZERO (gamer, Lima), aparte del portafolio profesional. Es la
 - No commitear `.env`, claves ni datos personales que el dueño no haya decidido publicar.
 
 ## Stack
-Astro 7 (salida estática) · islas React 19 + TypeScript estricto · Tailwind 4 · Three.js 0.187 (carga diferida) · Zod · Vitest · Biome. Zona horaria `America/Lima`. Despliegue previsto: Vercel (región `gru1`).
+Astro 7 (salida estática) · islas React 19 + TypeScript estricto · Tailwind 4 · Three.js 0.187 (carga diferida) · Zod · Vitest · Biome. Zona horaria `America/Lima`. Producción: https://mi-pagina-chi-five.vercel.app (Vercel, proyecto `mi-pagina`, región `gru1`). Cada push a `main` despliega solo en ~1 min; después comprueba que `/` responde 200 (desde la nube, con el MCP de Vercel: `vercel.app` no está permitido en el proxy).
 
 ## Editar el contenido
 Todo lo personal vive en `src/perfil.config.ts` y se valida con el esquema de `src/lib/perfil.ts` al compilar: si un dato no cumple (RR > 100, URL sin `https`, id de setup con mayúsculas…), el build falla con la ruta del campo.

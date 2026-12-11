@@ -1,0 +1,55 @@
+---
+import { perfil } from '../perfil.config';
+
+const medidas = {
+  '4/5': [960, 1200],
+  '1/1': [1080, 1080],
+  '3/2': [1200, 800],
+} as const;
+const pendientes = perfil.galeria.filter((f) => !f.src).length;
+---
+
+<section id="fotos" aria-labelledby="t-fotos" class="bg-carton pb-20 md:pb-28">
+  <div class="contenedor">
+    <div class="pliegue mb-20 text-grafito md:mb-28"></div>
+    <div class="mb-12 flex flex-wrap items-end justify-between gap-x-10 gap-y-4 md:mb-16">
+      <h2 id="t-fotos" class="rotulo titulo-seccion">Fotos incluidas</h2>
+      {pendientes > 0 && <p class="text-sm text-gris">{pendientes} ventanas esperando su foto</p>}
+    </div>
+
+    <ul class="columns-1 gap-4 sm:columns-2 md:gap-5 lg:columns-3">
+      {
+        perfil.galeria.map((f) => {
+          const [w, h] = medidas[f.proporcion];
+          return (
+            <li class="mb-4 break-inside-avoid md:mb-5">
+              <figure class="relative overflow-clip rounded-lg" style={`aspect-ratio: ${f.proporcion}`}>
+                {f.src ? (
+                  <img src={f.src} alt={f.titulo} width={w} height={h} loading="lazy" decoding="async" class="size-full object-cover" />
+                ) : (
+                  <div class="ventana absolute inset-0 grid place-items-center rounded-lg border-2 border-dashed border-grafito">
+                    <span class="rounded bg-carton px-2 py-1 text-xs text-gris">Foto pendiente</span>
+                  </div>
+                )}
+                <figcaption class="absolute inset-x-3 bottom-3 flex items-baseline justify-between gap-3 rounded bg-carton/90 px-3 py-2">
+                  <span class="font-medium">{f.titulo}</span>
+                  <span class="shrink-0 text-xs text-gris">{f.categoria}</span>
+                </figcaption>
+              </figure>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .ventana {
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--color-espuma) 0 10px,
+      var(--color-carton) 10px 20px
+    );
+  }
+</style>

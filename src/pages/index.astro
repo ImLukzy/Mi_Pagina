@@ -1,0 +1,33 @@
+---
+import Accesorios from '../components/Accesorios.astro';
+import Certificaciones from '../components/Certificaciones.astro';
+import Contenido from '../components/Contenido.astro';
+import Especificaciones from '../components/Especificaciones.astro';
+import Fotos from '../components/Fotos.astro';
+import Funda from '../components/Funda.astro';
+import Manual from '../components/Manual.astro';
+import Solapa from '../components/Solapa.astro';
+import Base from '../layouts/Base.astro';
+import { perfil } from '../perfil.config';
+
+const { persona, valorant: v } = perfil;
+---
+
+<Base
+  titulo={`${persona.alias} · Edición 1 de 1`}
+  descripcion={`${persona.alias}: ${v.rango.nombre} ${v.rango.division} en Valorant, setup, logros y cosas a la venta. ${persona.lema}`}
+>
+  <Funda />
+  <main>
+    <Especificaciones />
+    <Contenido />
+    <Certificaciones />
+    <Manual />
+    <Fotos />
+    <Accesorios />
+  </main>
+  <Solapa />
+  <script>
+    import '../scripts/escenas';
+  </script>
+</Base>

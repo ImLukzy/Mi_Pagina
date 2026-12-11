@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+import { perfil } from '../perfil.config';
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+}
+
+const { titulo, descripcion } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    {perfil.ejemplo && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#a3101a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <slot />
+    <div
+      id="aviso"
+      role="status"
+      aria-live="polite"
+      class="dato pointer-events-none fixed bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] left-1/2 z-50 max-w-[calc(100vw-2rem)] -translate-x-1/2 translate-y-[160%] rounded-md bg-impresion px-4 py-3 text-sm text-tinta shadow-[0_0.75rem_2rem_-0.5rem_rgb(0_0_0/0.6)] opacity-0 transition-[translate,opacity] duration-300 ease-bisagra data-[visible]:translate-y-0 data-[visible]:opacity-100"
+    >
+    </div>
+    <script>
+      import '../scripts/interaccion';
+    </script>
+  </body>
+</html>

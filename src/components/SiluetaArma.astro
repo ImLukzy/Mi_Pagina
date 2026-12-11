@@ -1,0 +1,27 @@
+---
+import type { TipoArma } from '../lib/perfil';
+
+/** Silueta troquelada de cada tipo de arma (dibujo propio, genérico). viewBox 240×90. */
+interface Props {
+  tipo: TipoArma;
+}
+const { tipo } = Astro.props;
+
+const trazos: Record<TipoArma, string> = {
+  rifle:
+    'M8 34h118l8-8h46v8h30v6h20v10h-22l-6 6h-40l-6 6h-16l-8 22h-22l6-22h-12l-8 10H74l4-12H30l-6 8H10l4-10H8z',
+  francotirador:
+    'M4 38h70v-10h54v10h104v8h-30v6h-56l-6 6h-18l-8 22h-20l6-22H66l-10 10H40l4-10H4zM84 22h36v6H84z',
+  pistola: 'M70 26h104v18h-12l-4 6h-40l-10 30H82l8-30h-8l-12-8z',
+  cuchillo:
+    'M40 46c40-24 100-26 150-18l-6 10c-40 0-86 6-120 18zM24 46h22l6 10-8 14H26l-4-12z',
+  subfusil:
+    'M30 32h96l8-6h40v8h22v12h-24l-6 6h-30l-6 26h-18l4-26h-20l-6 10H66l4-12H40l-4 6H26l2-10h-4z',
+  escopeta:
+    'M6 36h150l6-6h40v10h30v8h-34l-6 6H96l-8 24H70l4-24H44l-8 10H20l4-10H6z',
+};
+---
+
+<svg viewBox="0 0 240 90" class="silueta h-auto w-full" aria-hidden="true">
+  <path d={trazos[tipo]} fill="var(--color-hueco)" stroke="var(--color-corte)" stroke-width="1.5" stroke-linejoin="round"></path>
+</svg>

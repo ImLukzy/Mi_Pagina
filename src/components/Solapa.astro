@@ -1,0 +1,54 @@
+---
+import { barrasDe, formatearFecha, numeroDeSerie } from '../lib/formato';
+import { perfil } from '../perfil.config';
+import Icono from './Icono.astro';
+
+const { persona } = perfil;
+
+function barrasSvg(texto: string): { x: number; w: number }[] {
+  const anchos = barrasDe(texto);
+  const out: { x: number; w: number }[] = [];
+  let x = 0;
+  anchos.forEach((w, i) => {
+    if (i % 2 === 0) out.push({ x, w });
+    x += w;
+  });
+  return out;
+}
+const total = (texto: string) => barrasDe(texto).reduce((a, b) => a + b, 0);
+---
+
+<footer id="redes" aria-labelledby="t-redes" class="bg-carmesi text-impresion">
+  <div class="contenedor">
+    <div class="pliegue mb-16 text-rosado/60 md:mb-20" aria-hidden="true"></div>
+    <h2 id="t-redes" class="rotulo titulo-seccion mb-12 md:mb-16">Redes</h2>
+    <ul>
+      {
+        perfil.redes.map((r) => (
+          <li>
+            <a
+              href={r.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2 border-t-[1.5px] border-dashed border-rosado/50 py-6 no-underline md:grid-cols-[14rem_1fr_9rem_auto]"
+            >
+              <span class="rotulo text-4xl transition-colors group-hover:text-rosado md:text-5xl">{r.red}</span>
+              <span class="dato order-3 col-span-2 text-rosado md:order-none md:col-span-1">{r.usuario}</span>
+              <svg viewBox={`0 0 ${total(r.usuario)} 10`} preserveAspectRatio="none" class="hidden h-10 w-36 text-impresion md:block" aria-hidden="true">
+                {barrasSvg(r.usuario).map((b) => <rect x={b.x} y="0" width={b.w} height="10" fill="currentColor" />)}
+              </svg>
+              <Icono nombre="salir" class="size-7 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="pliegue mt-16 text-rosado/60"></div>
+    <div class="dato flex flex-wrap justify-between gap-x-8 gap-y-3 py-8 pb-[max(2rem,env(safe-area-inset-bottom,0px))] text-sm text-rosado">
+      <p>{persona.alias} · Edición 1 de 1 · Lote {numeroDeSerie(persona.alias)}</p>
+      <p>Hecho en {persona.ubicacion} · Actualizado {formatearFecha(persona.actualizado)}</p>
+      {perfil.ejemplo && <p class="w-full text-impresion">Datos de ejemplo: se reemplazan en src/perfil.config.ts.</p>}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,59 @@
+---
+import { formatearFecha, porcentaje } from '../lib/formato';
+import { perfil } from '../perfil.config';
+
+const { persona } = perfil;
+---
+
+<section id="manual" aria-labelledby="t-manual" class="bg-carton py-20 md:py-28">
+  <div class="contenedor">
+    <h2 id="t-manual" class="rotulo titulo-seccion mb-12 md:mb-16">Manual de uso</h2>
+
+    <div class="grid text-tinta lg:grid-cols-2">
+      <article class="pagina-manual pagina-manual--izq flex flex-col gap-6 rounded-t-sm bg-papel p-6 shadow-[inset_-2.5rem_0_2.5rem_-2.5rem_rgb(0_0_0/0.35)] md:p-10 lg:rounded-l-sm lg:rounded-tr-none">
+        <div class="flex items-baseline justify-between gap-4">
+          <h3 class="rotulo text-4xl">Ahora mismo</h3>
+          <p class="dato text-xs text-grafito">Act. {formatearFecha(persona.actualizado)}</p>
+        </div>
+        <dl class="flex flex-col">
+          {
+            perfil.ahora.map((a) => (
+              <div class="grid gap-1 border-t border-dashed border-tinta/30 py-4 sm:grid-cols-[9rem_1fr] sm:gap-4">
+                <dt class="text-sm text-grafito">{a.etiqueta}</dt>
+                <dd class="text-lg font-semibold">{a.valor}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <p class="mt-auto text-grafito">
+          {persona.abiertoADuos ? 'Abierto a dúos: escríbeme por Discord y jugamos.' : persona.estado}
+        </p>
+      </article>
+
+      <article class="pagina-manual pagina-manual--der flex flex-col gap-6 border-t border-dashed border-tinta/30 bg-papel p-6 shadow-[inset_2.5rem_0_2.5rem_-2.5rem_rgb(0_0_0/0.35)] md:p-10 lg:rounded-r-sm lg:border-t-0">
+        <h3 class="rotulo text-4xl">Misiones en curso</h3>
+        <ul class="flex flex-col gap-6">
+          {
+            perfil.misiones.map((m) => {
+              const p = porcentaje(m.actual, m.meta);
+              return (
+                <li>
+                  <div class="flex items-baseline justify-between gap-4">
+                    <p class="text-lg font-semibold">{m.titulo}</p>
+                    <p class="rotulo tabular text-3xl">{p}%</p>
+                  </div>
+                  <div class="mt-2 h-3 overflow-clip rounded-[2px] bg-tinta/12" role="img" aria-label={`${p}% completado`}>
+                    <div class="h-full bg-tinta" style={`width: ${p}%`} />
+                  </div>
+                  <p class="dato tabular mt-2 text-sm text-grafito">
+                    {m.unidad === 'S/' ? `S/ ${m.actual.toLocaleString('es-PE')} de S/ ${m.meta.toLocaleString('es-PE')}` : `${m.actual} de ${m.meta} ${m.unidad}`}
+                  </p>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>

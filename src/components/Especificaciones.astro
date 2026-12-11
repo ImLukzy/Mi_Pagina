@@ -1,0 +1,17 @@
+---
+import { perfil } from '../perfil.config';
+import ExploradorSetup from './ExploradorSetup';
+---
+
+<section id="especificaciones" aria-labelledby="t-especificaciones" class="bg-carmesi pb-20 text-impresion md:pb-28">
+  <div class="contenedor">
+    <div class="pliegue mb-16 text-rosado/60 md:mb-20" aria-hidden="true"></div>
+    <div class="mb-12 flex flex-wrap items-end justify-between gap-x-10 gap-y-4 md:mb-16">
+      <h2 id="t-especificaciones" class="rotulo titulo-seccion">Especificaciones</h2>
+      <p class="max-w-[34ch] text-rosado">
+        El escritorio desde donde juego. Toca un número para ver cada pieza.
+      </p>
+    </div>
+    <ExploradorSetup client:visible piezas={perfil.setup} />
+  </div>
+</section>

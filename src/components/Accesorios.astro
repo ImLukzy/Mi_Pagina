@@ -1,0 +1,53 @@
+---
+import { formatearSoles, ordenarTienda } from '../lib/formato';
+import { perfil } from '../perfil.config';
+import Icono from './Icono.astro';
+
+const { persona } = perfil;
+const articulos = ordenarTienda(perfil.tienda);
+const sello = { reservado: 'Reservado', vendido: 'Vendido' } as const;
+---
+
+<section id="accesorios" aria-labelledby="t-accesorios" class="bg-carmesi py-20 md:py-28">
+  <div class="contenedor">
+    <div class="mb-12 flex flex-wrap items-end justify-between gap-x-10 gap-y-4 md:mb-16">
+      <h2 id="t-accesorios" class="rotulo titulo-seccion">Accesorios</h2>
+      <p class="max-w-[34ch] text-rosado">
+        Se venden por separado. Entrega en Lima o envío; precios conversables.
+      </p>
+    </div>
+
+    <ul>
+      {
+        articulos.map((a) => {
+          const precio = formatearSoles(a.precioCentimos);
+          const mensaje = `Hola ${persona.alias}, me interesa: ${a.nombre} (${precio}). ¿Sigue disponible?`;
+          return (
+            <li class="articulo grid grid-cols-[1fr_auto] items-center gap-x-5 gap-y-3 border-t-[1.5px] border-dashed border-rosado/50 py-7 last:border-b-[1.5px] md:grid-cols-[1fr_auto_auto] md:gap-x-10">
+              <div class="min-w-0">
+                <h3 class={`rotulo text-[clamp(2rem,5vw,3.25rem)] ${a.estado === 'vendido' ? 'text-rosado/70' : ''}`}>{a.nombre}</h3>
+                <p class="mt-2 text-sm text-rosado">{a.condicion}</p>
+                <p class="mt-1 text-impresion/90">{a.detalle}</p>
+              </div>
+              <div class="pegatina relative row-span-2 grid size-24 -rotate-6 place-items-center rounded-full bg-impresion text-tinta shadow-[0_0.625rem_1rem_-0.5rem_rgb(30_0_4/0.7)] md:row-span-1 md:size-28">
+                <span class={`rotulo tabular text-center text-[1.6rem] md:text-3xl ${a.estado === 'vendido' ? 'line-through decoration-2' : ''}`}>{precio}</span>
+                {a.estado !== 'disponible' && (
+                  <span class="dato absolute -bottom-2 rotate-6 rounded-sm bg-tinta px-2 py-1 text-xs text-impresion">{sello[a.estado]}</span>
+                )}
+              </div>
+              <div class="md:justify-self-end">
+                {a.estado === 'disponible' ? (
+                  <button type="button" class="pestana" data-copiar={mensaje} data-copiado={`Mensaje copiado. Pégalo en Discord a ${persona.discord}`}>
+                    <span class="flex items-center gap-2 px-4 font-semibold"><Icono nombre="mensaje" />Me interesa</span>
+                  </button>
+                ) : (
+                  <p class="text-sm text-rosado">{a.estado === 'vendido' ? 'Ya tiene dueño' : 'Apartado por alguien'}</p>
+                )}
+              </div>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+</section>

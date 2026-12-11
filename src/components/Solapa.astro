@@ -48,7 +48,7 @@ const total = (texto: string) => barrasDe(texto).reduce((a, b) => a + b, 0);
     <div class="dato flex flex-wrap justify-between gap-x-8 gap-y-3 py-8 pb-[max(2rem,env(safe-area-inset-bottom,0px))] text-sm text-rosado">
       <p>{persona.alias} · Edición 1 de 1 · Lote {numeroDeSerie(persona.alias)}</p>
       <p>Hecho en {persona.ubicacion} · Actualizado {formatearFecha(persona.actualizado)}</p>
-      {perfil.ejemplo && <p class="w-full text-impresion">Datos de ejemplo: se reemplazan en src/perfil.config.ts.</p>}
+      {perfil.ejemplo && <p class="w-full font-sans text-impresion">Datos de ejemplo: se reemplazan en src/perfil.config.ts.</p>}
     </div>
   </div>
 </footer>

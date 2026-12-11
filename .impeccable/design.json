@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:00:00-05:00",
+  "title": "Design System: ZERO · Edición 1 de 1",
+  "extensions": {
+    "colorMeta": {
+      "carmesi": {
+        "role": "primary",
+        "displayName": "Carmesí de funda",
+        "canonical": "#a3101a",
+        "tonalRamp": [
+          "oklch(15% 0.060 26)",
+          "oklch(25% 0.177 26)",
+          "oklch(35% 0.177 26)",
+          "oklch(45% 0.177 26)",
+          "oklch(58% 0.177 26)",
+          "oklch(70% 0.177 26)",
+          "oklch(82% 0.177 26)",
+          "oklch(95% 0.060 26)"
+        ]
+      },
+      "carmesi-hondo": {
+        "role": "primary",
+        "displayName": "Carmesí hondo",
+        "canonical": "#6e0a12",
+        "tonalRamp": [
+          "oklch(15% 0.060 25)",
+          "oklch(25% 0.131 25)",
+          "oklch(35% 0.131 25)",
+          "oklch(45% 0.131 25)",
+          "oklch(58% 0.131 25)",
+          "oklch(70% 0.131 25)",
+          "oklch(82% 0.131 25)",
+          "oklch(95% 0.060 25)"
+        ]
+      },
+      "carton": {
+        "role": "neutral",
+        "displayName": "Cartón negro mate",
+        "canonical": "#0e0b0c",
+        "tonalRamp": [
+          "oklch(15% 0.006 356)",
+          "oklch(25% 0.006 356)",
+          "oklch(35% 0.006 356)",
+          "oklch(45% 0.006 356)",
+          "oklch(58% 0.006 356)",
+          "oklch(70% 0.006 356)",
+          "oklch(82% 0.006 356)",
+          "oklch(95% 0.006 356)"
+        ]
+      },
+      "espuma": {
+        "role": "neutral",
+        "displayName": "Espuma carbón",
+        "canonical": "#1b1718",
+        "tonalRamp": [
+          "oklch(15% 0.007 1)",
+          "oklch(25% 0.007 1)",
+          "oklch(35% 0.007 1)",
+          "oklch(45% 0.007 1)",
+          "oklch(58% 0.007 1)",
+          "oklch(70% 0.007 1)",
+          "oklch(82% 0.007 1)",
+          "oklch(95% 0.007 1)"
+        ]
+      },
+      "hueco": {
+        "role": "neutral",
+        "displayName": "Fondo de hueco",
+        "canonical": "#0a0808",
+        "tonalRamp": [
+          "oklch(15% 0.004 18)",
+          "oklch(25% 0.004 18)",
+          "oklch(35% 0.004 18)",
+          "oklch(45% 0.004 18)",
+          "oklch(58% 0.004 18)",
+          "oklch(70% 0.004 18)",
+          "oklch(82% 0.004 18)",
+          "oklch(95% 0.004 18)"
+        ]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel de manual",
+        "canonical": "#e9e8e5",
+        "tonalRamp": [
+          "oklch(15% 0.004 91)",
+          "oklch(25% 0.004 91)",
+          "oklch(35% 0.004 91)",
+          "oklch(45% 0.004 91)",
+          "oklch(58% 0.004 91)",
+          "oklch(70% 0.004 91)",
+          "oklch(82% 0.004 91)",
+          "oklch(95% 0.004 91)"
+        ]
+      },
+      "impresion": {
+        "role": "neutral",
+        "displayName": "Blanco de impresión",
+        "canonical": "#f6f3f1",
+        "tonalRamp": [
+          "oklch(15% 0.004 56)",
+          "oklch(25% 0.004 56)",
+          "oklch(35% 0.004 56)",
+          "oklch(45% 0.004 56)",
+          "oklch(58% 0.004 56)",
+          "oklch(70% 0.004 56)",
+          "oklch(82% 0.004 56)",
+          "oklch(95% 0.004 56)"
+        ]
+      },
+      "rosado": {
+        "role": "neutral",
+        "displayName": "Rosado media tinta",
+        "canonical": "#f4c9c6",
+        "tonalRamp": [
+          "oklch(15% 0.049 23)",
+          "oklch(25% 0.049 23)",
+          "oklch(35% 0.049 23)",
+          "oklch(45% 0.049 23)",
+          "oklch(58% 0.049 23)",
+          "oklch(70% 0.049 23)",
+          "oklch(82% 0.049 23)",
+          "oklch(95% 0.049 23)"
+        ]
+      },
+      "gris": {
+        "role": "neutral",
+        "displayName": "Gris cartón",
+        "canonical": "#a99fa0",
+        "tonalRamp": [
+          "oklch(15% 0.012 10)",
+          "oklch(25% 0.012 10)",
+          "oklch(35% 0.012 10)",
+          "oklch(45% 0.012 10)",
+          "oklch(58% 0.012 10)",
+          "oklch(70% 0.012 10)",
+          "oklch(82% 0.012 10)",
+          "oklch(95% 0.012 10)"
+        ]
+      },
+      "grafito": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "#4a4344",
+        "tonalRamp": [
+          "oklch(15% 0.010 8)",
+          "oklch(25% 0.010 8)",
+          "oklch(35% 0.010 8)",
+          "oklch(45% 0.010 8)",
+          "oklch(58% 0.010 8)",
+          "oklch(70% 0.010 8)",
+          "oklch(82% 0.010 8)",
+          "oklch(95% 0.010 8)"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#141011",
+        "tonalRamp": [
+          "oklch(15% 0.007 1)",
+          "oklch(25% 0.007 1)",
+          "oklch(35% 0.007 1)",
+          "oklch(45% 0.007 1)",
+          "oklch(58% 0.007 1)",
+          "oklch(70% 0.007 1)",
+          "oklch(82% 0.007 1)",
+          "oklch(95% 0.007 1)"
+        ]
+      },
+      "corte": {
+        "role": "neutral",
+        "displayName": "Filo de troquel",
+        "canonical": "#7d7476",
+        "tonalRamp": [
+          "oklch(15% 0.011 2)",
+          "oklch(25% 0.011 2)",
+          "oklch(35% 0.011 2)",
+          "oklch(45% 0.011 2)",
+          "oklch(58% 0.011 2)",
+          "oklch(70% 0.011 2)",
+          "oklch(82% 0.011 2)",
+          "oklch(95% 0.011 2)"
+        ]
+      },
+      "mapa": {
+        "role": "neutral",
+        "displayName": "Verde de mapa",
+        "canonical": "#5f6b5a",
+        "tonalRamp": [
+          "oklch(15% 0.030 136)",
+          "oklch(25% 0.030 136)",
+          "oklch(35% 0.030 136)",
+          "oklch(45% 0.030 136)",
+          "oklch(58% 0.030 136)",
+          "oklch(70% 0.030 136)",
+          "oklch(82% 0.030 136)",
+          "oklch(95% 0.030 136)"
+        ]
+      },
+      "rojo": {
+        "role": "neutral",
+        "displayName": "Rojo de contraluz (solo 3D)",
+        "canonical": "#ff5b60",
+        "tonalRamp": [
+          "oklch(15% 0.060 22)",
+          "oklch(25% 0.180 22)",
+          "oklch(35% 0.180 22)",
+          "oklch(45% 0.180 22)",
+          "oklch(58% 0.180 22)",
+          "oklch(70% 0.180 22)",
+          "oklch(82% 0.180 22)",
+          "oklch(95% 0.060 22)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Nombre expandido",
+        "purpose": "Solo el nombre del jugador (funda y tarjeta)."
+      },
+      "headline": {
+        "displayName": "Rótulo de sección",
+        "purpose": "Títulos de sección."
+      },
+      "title": {
+        "displayName": "Rótulo de panel",
+        "purpose": "Rótulos de panel, rango, artículos, redes, cifras grandes."
+      },
+      "body": {
+        "displayName": "Texto",
+        "purpose": "Texto corrido y lema."
+      },
+      "label": {
+        "displayName": "Etiqueta",
+        "purpose": "Botones, navegación, nombres de pieza."
+      },
+      "dato": {
+        "displayName": "Dato",
+        "purpose": "Solo datos reales: Riot ID, códigos, RR, precios, fechas, usuarios."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pestana",
+        "value": "0 0.5rem 1.25rem -0.5rem rgb(40 0 4 / 0.55)",
+        "purpose": "Pestaña en reposo sobre la funda."
+      },
+      {
+        "name": "pestana-hover",
+        "value": "0 0.875rem 1.5rem -0.625rem rgb(40 0 4 / 0.6)",
+        "purpose": "Pestaña levantada."
+      },
+      {
+        "name": "plancha",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.06), 0 1.5rem 3rem -2rem rgb(0 0 0 / 0.9)",
+        "purpose": "Inserto de espuma dentro del cartón."
+      },
+      {
+        "name": "hueco",
+        "value": "inset 0 0.75rem 1.5rem rgb(0 0 0 / 0.75), inset 0 -1px 0 rgb(255 255 255 / 0.05)",
+        "purpose": "Cavidad troquelada."
+      },
+      {
+        "name": "pieza-apoyada",
+        "value": "0 1rem 1.5rem -1rem rgb(0 0 0 / 0.9)",
+        "purpose": "Ficha de papel dentro de su hueco."
+      },
+      {
+        "name": "pegatina",
+        "value": "0 0.625rem 1rem -0.5rem rgb(30 0 4 / 0.7)",
+        "purpose": "Pegatinas de precio sobre la funda."
+      },
+      {
+        "name": "holo",
+        "value": "0 0.5rem 1rem -0.375rem rgb(0 0 0 / 0.5)",
+        "purpose": "Sello holográfico."
+      },
+      {
+        "name": "aviso",
+        "value": "0 0.75rem 2rem -0.5rem rgb(0 0 0 / 0.6)",
+        "purpose": "Aviso de copiado."
+      },
+      {
+        "name": "lomo",
+        "value": "inset ±2.5rem 0 2.5rem -2.5rem rgb(0 0 0 / 0.35)",
+        "purpose": "Sombra hacia el pliegue central del manual."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-bisagra",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Bisagras, sellos, aviso: desaceleración exponencial con peso."
+      },
+      {
+        "name": "ease-salida",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Pestañas y pegatinas."
+      },
+      {
+        "name": "pestana",
+        "value": "220ms",
+        "purpose": "Levantar la pestaña."
+      },
+      {
+        "name": "pegatina",
+        "value": "260ms",
+        "purpose": "Despegar la pegatina."
+      },
+      {
+        "name": "aviso",
+        "value": "300ms",
+        "purpose": "Entrada del aviso."
+      },
+      {
+        "name": "sello",
+        "value": "400ms",
+        "purpose": "Giro del sello de certificación."
+      },
+      {
+        "name": "apertura-caja",
+        "value": "1400ms",
+        "purpose": "La tapa se levanta y la tarjeta sube de la espuma, una vez al cargar."
+      },
+      {
+        "name": "pagina-manual",
+        "value": "scroll view() entry 0% → cover 35%",
+        "purpose": "Las páginas del manual se abren 24° desde el lomo (≥ 64rem)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pestaña perforada",
+      "kind": "button",
+      "refersTo": "pestana",
+      "description": "Acción primaria de copiar o escribir; el dato va en mono tras la perforación.",
+      "html": "<button class=\"ds-pestana\"><span class=\"ds-pestana-accion\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6.5\" y=\"6.5\" width=\"10\" height=\"10\" rx=\"1.5\"/><path d=\"M13.5 6.5V4.5a1 1 0 0 0-1-1h-8a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2\"/></svg>Copiar Riot ID</span><span class=\"ds-pestana-corte\" aria-hidden=\"true\"></span><span class=\"ds-pestana-dato\">zero#LAT</span></button>",
+      "css": ".ds-pestana{position:relative;display:inline-flex;align-items:stretch;min-height:3.25rem;background:var(--color-impresion,#f6f3f1);color:var(--color-tinta,#141011);border:0;border-radius:0.375rem;cursor:pointer;font:600 1rem/1.3 \"Geist Variable\",ui-sans-serif,system-ui,sans-serif;box-shadow:0 0.5rem 1.25rem -0.5rem rgb(40 0 4 / 0.55);transition:transform 220ms cubic-bezier(0.23,1,0.32,1),box-shadow 220ms cubic-bezier(0.23,1,0.32,1);padding:0}.ds-pestana:hover{transform:translateY(-2px) rotate(-0.6deg);box-shadow:0 0.875rem 1.5rem -0.625rem rgb(40 0 4 / 0.6)}.ds-pestana:active{transform:translateY(1px)}.ds-pestana:focus-visible{outline:2px solid currentColor;outline-offset:3px}.ds-pestana-accion{display:flex;align-items:center;gap:0.5rem;padding:0 1rem}.ds-pestana-corte{width:0;border-left:2px dotted rgb(20 16 17 / 0.45);margin-block:0.5rem}.ds-pestana-dato{display:flex;align-items:center;padding:0 1rem;font:400 1rem/1.3 \"Geist Mono Variable\",ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:0.01em}"
+    },
+    {
+      "name": "Botón punteado",
+      "kind": "button",
+      "refersTo": "boton-punteado",
+      "description": "Acción secundaria sobre la funda (Discord).",
+      "html": "<div class=\"ds-funda\"><button class=\"ds-punteado\"><span>Discord</span><span class=\"ds-punteado-dato\">zero.lat</span></button></div>",
+      "css": ".ds-funda{background:var(--color-carmesi,#a3101a);padding:1.5rem}.ds-punteado{display:inline-flex;align-items:center;gap:0.5rem;min-height:3.25rem;padding:0 1rem;background:transparent;color:var(--color-impresion,#f6f3f1);border:1.5px dashed rgb(244 201 198 / 0.7);border-radius:0.375rem;cursor:pointer;font:600 1rem/1.3 \"Geist Variable\",ui-sans-serif,sans-serif;transition:background-color 150ms,border-color 150ms}.ds-punteado:hover{border-color:var(--color-impresion,#f6f3f1);background:var(--color-carmesi-hondo,#6e0a12)}.ds-punteado:focus-visible{outline:2px solid currentColor;outline-offset:3px}.ds-punteado-dato{font:400 1rem \"Geist Mono Variable\",ui-monospace,monospace}"
+    },
+    {
+      "name": "Navegación de la funda",
+      "kind": "nav",
+      "refersTo": "enlace-nav",
+      "description": "Número de serie, pegatina Muestra y enlaces de sección; debajo, un pliegue.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-serie\">Z0-4767</span><span class=\"ds-muestra\">Muestra</span><ul><li><a href=\"#\">Setup</a></li><li><a href=\"#\">Valorant</a></li><li><a href=\"#\">Logros</a></li><li><a href=\"#\">Tienda</a></li></ul></nav><div class=\"ds-pliegue\"></div>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:1rem;background:var(--color-carmesi,#a3101a);color:var(--color-impresion,#f6f3f1);padding:1rem 1rem 0.75rem;font-family:\"Geist Variable\",sans-serif}.ds-nav ul{display:flex;gap:0.25rem;list-style:none;margin:0 0 0 auto;padding:0}.ds-nav a{display:block;padding:0.5rem;border-radius:0.25rem;color:inherit;text-decoration:none;font-weight:500;font-size:0.9375rem}.ds-nav a:hover{text-decoration:underline;text-underline-offset:0.2em}.ds-nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}.ds-nav-serie{font:400 0.875rem \"Geist Mono Variable\",monospace;color:var(--color-rosado,#f4c9c6)}.ds-muestra{background:var(--color-impresion,#f6f3f1);color:var(--color-carmesi,#a3101a);border-radius:0.125rem;padding:0.125rem 0.375rem;font-size:0.75rem;font-weight:600;text-transform:uppercase}.ds-pliegue{background:var(--color-carmesi,#a3101a);color:var(--color-impresion,#f6f3f1);height:0;border-top:1.5px dashed currentColor;opacity:0.45}"
+    },
+    {
+      "name": "Inserto con huecos",
+      "kind": "card",
+      "refersTo": "inserto",
+      "description": "Una sola plancha de espuma; cada pieza en su hueco troquelado.",
+      "html": "<div class=\"ds-carton\"><div class=\"ds-inserto\"><div class=\"ds-hueco\"><div class=\"ds-ficha\"><p class=\"ds-rotulo\">Ficha de la temporada</p><dl><div><dt>K/D</dt><dd>1.34</dd></div><div><dt>Headshots</dt><dd>27.4%</dd></div></dl></div></div><div class=\"ds-hueco ds-hueco-hex\"></div></div></div>",
+      "css": ".ds-carton{background:var(--color-carton,#0e0b0c);padding:1.5rem}.ds-inserto{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;padding:1.5rem;background:var(--color-espuma,#1b1718);border-radius:0.375rem;box-shadow:inset 0 1px 0 rgb(255 255 255 / 0.06),0 1.5rem 3rem -2rem rgb(0 0 0 / 0.9)}.ds-hueco{background:var(--color-hueco,#0a0808);border-radius:0.25rem;padding:1rem;box-shadow:inset 0 0.75rem 1.5rem rgb(0 0 0 / 0.75),inset 0 -1px 0 rgb(255 255 255 / 0.05)}.ds-hueco-hex{aspect-ratio:1;border-radius:0;clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);background:radial-gradient(circle at 50% 40%,var(--color-hueco,#0a0808) 45%,#000)}.ds-ficha{transform:rotate(-1deg);background:var(--color-papel,#e9e8e5);color:var(--color-tinta,#141011);border-radius:0.125rem;padding:1.25rem;box-shadow:0 1rem 1.5rem -1rem rgb(0 0 0 / 0.9);font-family:\"Geist Variable\",sans-serif}.ds-ficha dl{margin:1rem 0 0}.ds-ficha dl div{display:flex;align-items:baseline;border-top:1px dotted rgb(20 16 17 / 0.4);padding:0.625rem 0}.ds-ficha dd{margin-left:auto;font:850 1.875rem/0.9 \"Archivo Variable\",sans-serif;font-stretch:72%;font-variant-numeric:tabular-nums}.ds-rotulo{margin:0;font:850 1.875rem/0.9 \"Archivo Variable\",\"Arial Narrow\",sans-serif;font-stretch:72%;text-transform:uppercase;letter-spacing:-0.01em}"
+    },
+    {
+      "name": "Pegatina de precio",
+      "kind": "custom",
+      "refersTo": "pegatina-precio",
+      "description": "Precio pegado sobre la funda; se despega al pasar el puntero por la fila.",
+      "html": "<div class=\"ds-funda-fila\"><span class=\"ds-nombre\">Mouse gamer 80 g</span><div class=\"ds-pegatina\"><span>S/ 180</span></div></div>",
+      "css": ".ds-funda-fila{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:var(--color-carmesi,#a3101a);color:var(--color-impresion,#f6f3f1);padding:1.75rem 1.5rem;border-top:1.5px dashed rgb(244 201 198 / 0.5)}.ds-nombre{font:850 2.25rem/0.9 \"Archivo Variable\",sans-serif;font-stretch:72%;text-transform:uppercase}.ds-pegatina{display:grid;place-items:center;width:7rem;height:7rem;border-radius:9999px;background:var(--color-impresion,#f6f3f1);color:var(--color-tinta,#141011);transform:rotate(-6deg);transform-origin:85% 15%;box-shadow:0 0.625rem 1rem -0.5rem rgb(30 0 4 / 0.7);transition:transform 260ms cubic-bezier(0.23,1,0.32,1);font:850 1.875rem/0.9 \"Archivo Variable\",sans-serif;font-stretch:72%;font-variant-numeric:tabular-nums}.ds-funda-fila:hover .ds-pegatina{transform:rotate(-13deg) translate(-2px,-3px)}"
+    },
+    {
+      "name": "Sello holográfico",
+      "kind": "custom",
+      "refersTo": "sello-holo",
+      "description": "La única superficie iridiscente de la página.",
+      "html": "<div class=\"ds-fondo-holo\"><p class=\"ds-holo\">Abierto a dúos</p></div>",
+      "css": ".ds-fondo-holo{background:var(--color-carmesi,#a3101a);padding:2rem}.ds-holo{display:grid;place-items:center;width:7rem;height:7rem;margin:0;padding:0.75rem;border-radius:9999px;transform:rotate(12deg);text-align:center;font:600 0.875rem/1.25 \"Geist Variable\",sans-serif;color:var(--color-tinta,#141011);background:radial-gradient(circle at 30% 25%,rgb(255 255 255 / 0.85),transparent 38%),conic-gradient(from 0deg,#c9b8ff,#8ff2e2,#fff1a8,#ffc2e6,#a9c0ff,#c9b8ff);box-shadow:0 0.5rem 1rem -0.375rem rgb(0 0 0 / 0.5)}"
+    },
+    {
+      "name": "Sello de certificación",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Sello de goma sobre papel; carmesí para épico y legendario.",
+      "html": "<div class=\"ds-papel\"><svg class=\"ds-sello\" viewBox=\"0 0 160 160\" width=\"144\" height=\"144\" aria-hidden=\"true\"><defs><path id=\"ds-arco\" d=\"M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0\"/></defs><circle cx=\"80\" cy=\"80\" r=\"74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"80\" r=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text fill=\"currentColor\" font-size=\"12.5\" font-family=\"Geist Mono Variable, monospace\" letter-spacing=\"2.5\"><textPath href=\"#ds-arco\">TORNEO · 2025 · ÉPICO ·</textPath></text><text x=\"80\" y=\"92\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"34\" font-family=\"Archivo Variable, sans-serif\" font-weight=\"900\" style=\"font-stretch:72%\">03</text></svg></div>",
+      "css": ".ds-papel{background:var(--color-papel,#e9e8e5);padding:2rem;display:grid;place-items:center}.ds-sello{color:var(--color-carmesi,#a3101a);transform:rotate(-7deg);transition:transform 400ms cubic-bezier(0.16,1,0.3,1)}.ds-papel:hover .ds-sello{transform:rotate(18deg)}"
+    },
+    {
+      "name": "Aviso",
+      "kind": "custom",
+      "refersTo": "aviso",
+      "description": "Confirmación al copiar; sube desde abajo.",
+      "html": "<div class=\"ds-aviso\" role=\"status\">Riot ID copiado</div>",
+      "css": ".ds-aviso{display:inline-block;background:var(--color-impresion,#f6f3f1);color:var(--color-tinta,#141011);border-radius:0.375rem;padding:0.75rem 1rem;font:400 0.875rem/1.4 \"Geist Variable\",sans-serif;box-shadow:0 0.75rem 2rem -0.5rem rgb(0 0 0 / 0.6)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La caja de edición limitada",
+    "overview": "La página entera es el empaque de un producto único: el jugador. Una funda de cartón impreso en carmesí cubre la cabecera, el setup, la tienda y las redes; al abrirla aparece una caja de cartón negro mate con un inserto de espuma carbón donde cada pieza (emblema, ficha, mira, skins) descansa en su hueco troquelado. Los documentos que vienen dentro de la caja (certificaciones, manual) están impresos en papel blanco. Todo es impresión plana sobre materiales físicos; la única superficie iridiscente es un sello holográfico.\n\nLa densidad es de empaque: rótulos enormes y condensados, tablas de especificaciones, números de serie, códigos de barras, pegatinas de precio y líneas de pliegue punteadas. El movimiento es de objeto con peso: bisagras que se abren con desaceleración exponencial, páginas que se despliegan desde el lomo, pegatinas que se despegan desde una esquina. El 3D (Three.js, construido por código) repite los mismos materiales y nunca bloquea la lectura.\n\nRechazos confirmados: el dashboard oscuro con neón, RGB o HUD de ciencia ficción; la marca, fuente o estética oficial de Riot; y el lenguaje del portafolio profesional del dueño (negro frío, acento lila, serif cursiva, tarjetas de vidrio).",
+    "keyCharacteristics": [
+      "Funda carmesí a sangre que alterna con cartón negro y papel impreso, sección por sección.",
+      "Dos anchos de una misma familia: Archivo expandido solo para el nombre, Archivo condensado para todo rótulo.",
+      "Geist Mono únicamente para datos reales.",
+      "Profundidad por troquel (huecos hundidos), no por tarjetas flotantes.",
+      "Separadores como pliegues y perforaciones punteadas.",
+      "Un solo sello holográfico en toda la página."
+    ],
+    "rules": [
+      {
+        "name": "The Print-White Rule",
+        "body": "Sobre carmesí, el texto es blanco de impresión o rosado. Tinta sobre carmesí da 2,4:1: no se usa para texto, ni siquiera en rótulos grandes.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Hologram Rule",
+        "body": "El sello holográfico es la única superficie iridiscente de la página. Sus colores viven dentro de ese componente y no se reutilizan en ningún otro lugar.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sleeve Rule",
+        "body": "Cada sección es un material: funda (carmesí), caja (cartón y espuma) o impreso (papel). No se inventan superficies intermedias ni degradados entre ellas.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Widths Rule",
+        "body": "El ancho expandido pertenece solo al nombre del jugador. Todo otro rótulo usa el ancho condensado. Nunca un ancho intermedio.",
+        "section": "typography"
+      },
+      {
+        "name": "The Real-Data Mono Rule",
+        "body": "Geist Mono es para datos reales que se copian, se comparan o se verifican. Frases, estados y avisos van en Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fold Rule",
+        "body": "Cuando dos secciones del mismo material se tocan, las separa un pliegue: una línea punteada de 1,5 px a todo el ancho del contenedor, al 45 % de opacidad.",
+        "section": "layout"
+      },
+      {
+        "name": "The Die-Cut Rule",
+        "body": "Las piezas de la caja no flotan en tarjetas: se alojan en huecos hundidos de una sola plancha de espuma.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do asignar a cada sección nueva un material de la caja: funda carmesí, cartón y espuma, o papel impreso.",
+      "Do separar filas con filetes punteados de 1,5 px y secciones del mismo material con un pliegue.",
+      "Do alojar las piezas de una sección de cartón en huecos de un único inserto de espuma.",
+      "Do usar la pestaña perforada para toda acción de copiar o escribir, con el dato en mono tras la perforación.",
+      "Do mover solo `transform` y `opacity`, con la curva de bisagra (cubic-bezier(0.16, 1, 0.3, 1)) o la de salida (cubic-bezier(0.23, 1, 0.32, 1)), y apagarlo todo con `prefers-reduced-motion`.",
+      "Do medir el contraste: blanco de impresión o rosado sobre carmesí; tinta o grafito sobre papel."
+    ],
+    "donts": [
+      "Don't poner texto en tinta sobre carmesí (2,4:1).",
+      "Don't añadir una segunda superficie iridiscente, brillos de neón, RGB o HUD de ciencia ficción.",
+      "Don't usar la marca, la fuente ni la estética oficial de Riot.",
+      "Don't acercarse al portafolio del dueño: negro frío, acento lila, serif cursiva o tarjetas de vidrio.",
+      "Don't usar Geist Mono para frases, estados o avisos.",
+      "Don't poner antetítulos pequeños sobre los títulos de sección: el título y su metadato a la derecha bastan.",
+      "Don't resolver una sección con una grilla de tarjetas iguales flotando sobre el fondo."
+    ]
+  }
+}
